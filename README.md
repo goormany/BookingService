@@ -53,8 +53,8 @@ src/
 
 1. **Клонируйте репозиторий**
    ```bash
-   git clone https://gitlab.com/goormany-group/BookingRoomsService.git
-   cd BookingRoomsService
+   git clone https://github.com/goormany/BookingService
+   cd BookingService
    ```
 
 2. **Настройте переменные окружения**
